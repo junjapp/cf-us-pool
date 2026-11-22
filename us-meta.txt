@@ -1,5 +1,5 @@
-updated_at_utc=2026-11-15T11:01:26Z
-shard=2
-fresh_count=124
+updated_at_utc=2026-11-22T11:39:06Z
+shard=3
+fresh_count=2102
 final_count=200
 top_count=20
